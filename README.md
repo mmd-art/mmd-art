@@ -6,7 +6,7 @@
 
 Amsterdam Area, Netherlands
 
-[LinkedIn](https://www.linkedin.com/in/artem-mamedov) · [Email](mailto:mmd.artem@icloud.com)
+[LinkedIn](https://www.linkedin.com/in/artem-mamedov) · [Email](mailto:artem@mmd.red)
 
 </div>
 
