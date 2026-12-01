@@ -2,11 +2,11 @@
 
 # Artem Mamedov
 
-**Building at the intersection of business and AI | Product Developer | Agents & Automation | Strategic Projects Team @ AISO**
+**Building at the intersection of business and AI | Product Developer | Agents & Automation | AI Engineer @ AISO**
 
 Amsterdam Area, Netherlands
 
-[LinkedIn](https://www.linkedin.com/in/artem-mamedov) · [Email](mailto:artem@mmd.red)
+[LinkedIn](https://www.linkedin.com/in/artem-mamedov) | [Email](mailto:artem@mmd.red)
 
 </div>
 
@@ -16,6 +16,11 @@ Amsterdam Area, Netherlands
 
 - I build AI products and agent systems that solve real problems.
 - I combine a business perspective with product development, turning ideas into useful tools.
+
+## Recent
+
+- Winner of the Wildcard track and the €10,000 main prize at Big Berlin Hack (November 2026) with [Diaphana](https://github.com/mmd-art/diaphana), built by a team of four. Live: [diaphana.mmd.red](https://diaphana.mmd.red)
+- AI Engineer on AISO's AI Engineering Team since November 2026, alongside the Strategic Projects Team.
 
 ## Focus Areas
 
