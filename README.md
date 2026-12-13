@@ -19,6 +19,7 @@ Amsterdam Area, Netherlands
 
 ## Recent
 
+- Finalist at NS27 Arctic Express (December 2026) with [Nyren](https://github.com/nyrenai/nyren), runner-up in the Boat track, built by a team of four. Live: [nyren.ai](https://nyren.ai)
 - Winner of the Wildcard track and the €10,000 main prize at Big Berlin Hack (November 2026) with [Diaphana](https://github.com/mmd-art/diaphana), built by a team of four. Live: [diaphana.mmd.red](https://diaphana.mmd.red)
 - AI Engineer on AISO's AI Engineering Team since November 2026, alongside the Strategic Projects Team.
 
